@@ -12,14 +12,18 @@ panel_admin: false
 ports:
   21821/tcp: 21821
   21822/tcp: 21822
+  18554/tcp: null
 ports_description:
   21821/tcp: "FTP Control connection port"
   21822/tcp: "FTP Data connection port"
+  18554/tcp: "RTSP live streams (Home Assistant reaches them without this)"
 map:
   - config:rw
   - media:rw
 services:
   - "mqtt:want"
+discovery:
+  - nanonvr
 arch:
   - aarch64
   - amd64
