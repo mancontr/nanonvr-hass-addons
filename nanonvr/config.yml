@@ -1,6 +1,6 @@
 name: "NanoNVR"
 description: "The tiniest NVR."
-version: "1.9.0"
+version: "1.9.1"
 slug: "nanonvr"
 url: "https://github.com/mancontr/nanonvr"
 image: "mancontr/nanonvr"
@@ -20,8 +20,6 @@ ports_description:
 map:
   - config:rw
   - media:rw
-services:
-  - "mqtt:want"
 discovery:
   - nanonvr
 arch:
